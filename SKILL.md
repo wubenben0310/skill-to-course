@@ -1,6 +1,6 @@
 ---
 name: skill-to-course
-description: "将任意 OpenClaw skill 转换为美观、交互式的单页 HTML 课程页面，帮助用户在安装前真正感知该 skill 的能力、工作原理和使用场景。触发词：预览 skill、skill 介绍页、给我看看这个 skill 能干嘛、skill 转课程、skill-to-course、生成 skill 介绍、可视化 skill、skill preview、turn this skill into a course、explain this skill interactively。输出一个自包含的单页 HTML 文件，含滚动导航、动画可视化、技术流程与通俗中文并排对照、互动小测试。"
+description: "将任意 skill 转换为美观、交互式的单页 HTML 课程页面，帮助用户在安装前真正感知该 skill 的能力、工作原理和使用场景。触发词：预览 skill、skill 介绍页、给我看看这个 skill 能干嘛、skill 转课程、skill-to-course、生成 skill 介绍、可视化 skill、skill preview、turn this skill into a course、explain this skill interactively。输出一个自包含的单页 HTML 文件，含滚动导航、动画可视化、技术流程与通俗中文并排对照、互动小测试。"
 ---
 
 # Skill-to-Course
@@ -11,7 +11,7 @@ description: "将任意 OpenClaw skill 转换为美观、交互式的单页 HTML
 > 感谢原作者 [@zarazhangrui](https://github.com/zarazhangrui) 🙏
 
 
-将任意 OpenClaw skill 转换为**美观、自包含的单页 HTML 课程页面**。让用户在安装 skill 之前，就能真实感知：它能做什么、怎么触发、背后怎么运作。
+将任意 skill 转换为**美观、自包含的单页 HTML 课程页面**。让用户在安装 skill 之前，就能真实感知：它能做什么、怎么触发、背后怎么运作。
 
 不是说明书。是**体验**。
 
