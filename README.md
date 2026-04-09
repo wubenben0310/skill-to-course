@@ -1,6 +1,6 @@
 # skill-to-course
 
-将任意 OpenClaw skill 转换为**美观、自包含的单页 HTML 课程页面**。
+将任意 skill 转换为**美观、自包含的单页 HTML 课程页面**。
 
 让用户在安装 skill 之前，就能真实感知：它能做什么、怎么触发、背后怎么运作。
 
